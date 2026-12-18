@@ -1,0 +1,87 @@
+Lingua|Language|Idioma|语言|भाषा|言語
+Aggiorna|Refresh|Actualizar|刷新|रीफ़्रेश|更新
+Aggiorna app e microfoni|Refresh applications and microphones|Actualizar aplicaciones y micrófonos|刷新应用和麦克风|ऐप और माइक्रोफ़ोन रीफ़्रेश करें|アプリとマイクを更新
+Guida a Duofono|Duofono guide|Guía de Duofono|Duofono 使用指南|Duofono गाइड|Duofono ガイド
+Tieni in primo piano|Always on top|Mantener encima|置顶|हमेशा ऊपर रखें|常に手前に表示
+Disattiva primo piano|Unpin window|Dejar de mantener encima|取消置顶|ऊपर से हटाएँ|最前面表示を解除
+Vista compatta|Compact view|Vista compacta|紧凑视图|कॉम्पैक्ट दृश्य|コンパクト表示
+Mixer completo|Full mixer|Mezclador completo|完整视图|पूरा मिक्सर|通常表示
+Riduci a icona|Minimize|Minimizar|最小化|छोटा करें|最小化
+Nascondi nella barra delle applicazioni|Hide in system tray|Ocultar en la bandeja del sistema|隐藏到系统托盘|सिस्टम ट्रे में छिपाएँ|通知領域に隠す
+Avvia condivisione|Start sharing|Compartir audio|开始共享|साझा करें|共有を開始
+Ferma condivisione|Stop sharing|Dejar de compartir|停止共享|साझा करना रोकें|共有を停止
+Avvia|Start|Iniciar|开始|शुरू करें|開始
+Ferma|Stop|Detener|停止|रोकें|停止
+Prova 7 secondi|Test 7 seconds|Prueba 7 segundos|测试 7 秒|जाँच 7 सेकंड|7秒テスト
+Prova mix per 7 secondi|Test the mix for 7 seconds|Probar la mezcla durante 7 segundos|测试混音 7 秒|7 सेकंड के लिए मिक्स जाँचें|ミックスを7秒間テスト
+Registra 7 secondi e riascolta in locale. Nessun file salvato.|Record and play back 7 seconds locally. No file is saved.|Graba y escucha 7 segundos sin guardar archivos.|在本机录制并回放 7 秒，不保存文件。|7 सेकंड रिकॉर्ड करके सुनें। कोई फ़ाइल नहीं बनेगी।|7秒間録音して再生します。ファイルは保存されません。
+In pausa|Paused|En pausa|已暂停|विराम|待機中
+Silenzia o riattiva il canale|Mute or unmute channel|Silenciar o activar el canal|切换声道静音|चैनल म्यूट या अनम्यूट करें|チャンネルのミュート切り替え
+Silenzia|Mute|Silenciar|静音|म्यूट|ミュート
+Riattiva|Unmute|Activar|取消静音|अनम्यूट|解除
+Microfono|Microphone|Micrófono|麦克风|माइक|マイク
+Scegli un microfono|Select a microphone|Elige un micrófono|选择麦克风|माइक्रोफ़ोन चुनें|マイクを選択
+Volume Microfono|Microphone volume|Volumen del micrófono|麦克风音量|माइक की आवाज़|マイク音量
+Abbassa volume Microfono|Lower microphone volume|Bajar volumen del micrófono|降低麦克风音量|माइक की आवाज़ घटाएँ|マイク音量を下げる
+Alza volume Microfono|Raise microphone volume|Subir volumen del micrófono|提高麦克风音量|माइक की आवाज़ बढ़ाएँ|マイク音量を上げる
+Livello del canale in dBFS|Channel level in dBFS|Nivel del canal en dBFS|声道电平 (dBFS)|चैनल स्तर (dBFS)|チャンネルレベル (dBFS)
+Sorgente|Source|Fuente|应用音频|ऐप ऑडियो|アプリ音声
+Scegli un’app|Select an application|Elige una aplicación|选择应用|ऐप चुनें|アプリを選択
+Volume dell’app|application volume|Volumen de la aplicación|应用音量|ऐप की आवाज़|アプリ音量
+Abbassa volume dell’app|Lower application volume|Bajar volumen de la aplicación|降低应用音量|ऐप की आवाज़ घटाएँ|アプリ音量を下げる
+Alza volume dell’app|Raise application volume|Subir volumen de la aplicación|提高应用音量|ऐप की आवाज़ बढ़ाएँ|アプリ音量を上げる
+Boost|Boost|Boost|增强|बूस्ट|ブースト
+Limitatore attivo|Limiter active|Limitador activo|限幅中|लिमिटर चालू|リミッター作動中
+Boost dell’app in decibel|Application boost in decibels|Boost de la aplicación en decibelios|应用增强（分贝）|ऐप बूस्ट (डेसीबल)|アプリのブースト（デシベル）
+Azzera il boost|Reset boost|Restablecer boost|重置增强|बूस्ट रीसेट करें|ブーストをリセット
+Silenzia microfono|Mute microphone|Silenciar micrófono|麦克风静音|माइक म्यूट करें|マイクをミュート
+Riattiva microfono|Unmute microphone|Activar micrófono|取消麦克风静音|माइक अनम्यूट करें|マイクのミュートを解除
+Silenzia audio dell’app|Mute application|Silenciar aplicación|应用静音|ऐप म्यूट करें|アプリをミュート
+Riattiva audio dell’app|Unmute application|Activar aplicación|取消应用静音|ऐप अनम्यूट करें|アプリのミュートを解除
+Chiudi guida|Close guide|Cerrar guía|关闭指南|गाइड बंद करें|ガイドを閉じる
+Annulla|Cancel|Cancelar|取消|रद्द करें|キャンセル
+Annulla prova|Cancel test|Cancelar prueba|取消测试|जाँच रद्द करें|テストを中止
+Annulla ed elimina la prova (Esc)|Cancel and discard test (Esc)|Cancelar y borrar la prueba (Esc)|取消并删除测试录音 (Esc)|जाँच रद्द करके मिटाएँ (Esc)|テストを中止して削除 (Esc)
+Annullamento…|Cancelling…|Cancelando…|正在取消…|रद्द हो रहा है…|中止中…
+Metti in pausa la sorgente|Pause the source|Pausa la fuente|暂停音源|स्रोत को रोकें|音源を一時停止
+Preparazione…|Preparing…|Preparando…|准备中…|तैयारी…|準備中…
+Registrazione|Recording|Grabando|录制中|रिकॉर्डिंग|録音中
+Riascolto|Playback|Reproduciendo|回放中|प्लेबैक|再生中
+Aggiornamento in attesa|Update pending|Actualización pendiente|等待更新|अपडेट लंबित|更新待ち
+Avvia l’audio e premi Aggiorna|Play audio and refresh|Reproduce audio y pulsa Actualizar|播放音频并刷新|ऑडियो चलाकर रीफ़्रेश करें|音声を再生して更新
+Canali silenziati|Channels muted|Canales silenciados|声道已静音|चैनल म्यूट हैं|全チャンネルをミュート中
+Cavo assente|Cable unavailable|Cable no disponible|找不到虚拟声卡|केबल नहीं मिला|ケーブル未検出
+In diretta|Live|En directo|共享中|लाइव|共有中
+Microfono assente|No microphone|Sin micrófono|无麦克风|माइक नहीं मिला|マイク未検出
+Verifica VB-CABLE|Check VB-CABLE|Comprueba VB-CABLE|检查 VB-CABLE|VB-CABLE जाँचें|VB-CABLE を確認
+Arresto…|Stopping…|Deteniendo…|正在停止…|रुक रहा है…|停止中…
+Connessione…|Connecting…|Conectando…|连接中…|कनेक्ट हो रहा है…|接続中…
+Verifica le sorgenti|Check your sources|Comprueba las fuentes|检查音源|स्रोत जाँचें|音源を確認
+Apri Duofono|Open Duofono|Abrir Duofono|打开 Duofono|Duofono खोलें|Duofono を開く
+Esci|Quit|Salir|退出|बंद करें|終了
+Prova locale|Local test|Prueba local|本地测试|स्थानीय जाँच|ローカルテスト
+Duofono è in background|Duofono is in the background|Duofono está en segundo plano|Duofono 正在后台运行|Duofono बैकग्राउंड में चल रहा है|Duofono はバックグラウンドで実行中です
+La condivisione continua. Clic destro sull’icona per fermarla o uscire.|Sharing continues. Right-click the icon to stop or quit.|Sigues compartiendo. Haz clic derecho en el icono para detener o salir.|共享仍在继续。右键单击图标可停止或退出。|साझा करना जारी है। रोकने या बाहर निकलने के लिए आइकन पर राइट-क्लिक करें।|共有は続きます。アイコンを右クリックして停止または終了できます。
+Clic sull’icona per aprire. Clic destro per uscire.|Click the icon to open. Right-click to quit.|Haz clic en el icono para abrir y clic derecho para salir.|单击图标打开，右键单击退出。|खोलने के लिए क्लिक करें। बाहर निकलने के लिए राइट-क्लिक करें।|クリックで開き、右クリックで終了します。
+1. Imposta l’ingresso audio|1. Set the audio input|1. Configura la entrada de audio|1. 设置音频输入|1. ऑडियो इनपुट चुनें|1. 音声入力の設定
+Nell’app che riceve il mix, seleziona CABLE Output come ingresso audio o microfono.|In the receiving application, select CABLE Output as the audio input or microphone.|En la aplicación que recibe la mezcla, elige CABLE Output como entrada de audio o micrófono.|在接收混音的应用中，将音频输入或麦克风设为 CABLE Output。|मिक्स पाने वाले ऐप में ऑडियो इनपुट या माइक्रोफ़ोन के लिए CABLE Output चुनें।|ミックスを受け取るアプリで、音声入力またはマイクに CABLE Output を選びます。
+2. Scegli le sorgenti|2. Select sources|2. Elige las fuentes|2. 选择音源|2. स्रोत चुनें|2. 音源の選択
+Seleziona il microfono e l’app da condividere. Se manca, avvia la riproduzione e premi Aggiorna. Un browser condivide l’audio di tutte le schede.|Select your microphone and the application to share. If it’s missing, start playback and click Refresh. Browsers share audio from all tabs.|Elige el micrófono y la aplicación. Si no aparece, reproduce audio y pulsa Actualizar. Los navegadores comparten todas las pestañas.|选择麦克风和要共享的应用。若应用未列出，请播放音频并点击刷新。浏览器会共享所有标签页的声音。|माइक और ऐप चुनें। ऐप न दिखे तो ऑडियो चलाकर रीफ़्रेश दबाएँ। ब्राउज़र के सभी टैब की आवाज़ साझा होती है।|マイクと共有するアプリを選びます。表示されない場合は音声を再生し、更新を押します。ブラウザでは全タブの音声が共有されます。
+3. Regola i livelli|3. Adjust levels|3. Ajusta los niveles|3. 调节音量|3. स्तर बदलें|3. 音量の調整
+Regola i volumi sugli archi o con + e −. Il Boost amplifica solo l’audio dell’app nel mix. Riducilo se il limitatore si attiva spesso.|Use the arcs or + and − to adjust volume. Boost increases only the application audio in the mix. Reduce it if the limiter activates often.|Ajusta el volumen con los arcos o con + y −. El boost solo amplifica el audio de la aplicación en la mezcla. Bájalo si el limitador se activa a menudo.|拖动弧形滑块或按 + 和 − 调节音量。增强只会放大混音中的应用音频。若经常触发限幅，请降低增强。|आवाज़ बदलने के लिए चाप या + और − का उपयोग करें। बूस्ट केवल मिक्स में ऐप की आवाज़ बढ़ाता है। लिमिटर बार-बार चालू हो तो बूस्ट घटाएँ।|円弧または + と − で音量を調整します。ブーストはミックス内のアプリ音声だけを増幅します。リミッターが頻繁に作動する場合はブーストを下げてください。
+4. Prova e condividi|4. Test and share|4. Prueba y comparte|4. 测试并共享|4. जाँचें और साझा करें|4. テストと共有
+Premi Prova 7 secondi per registrare il mix in memoria. Hai 3 secondi per mettere in pausa la sorgente prima del riascolto. Il campione viene eliminato al termine o con Esc. Per trasmettere, premi Avvia condivisione.|Click Test 7 seconds to record the mix in memory. You have 3 seconds to pause the source before playback. The clip is deleted at the end or with Esc. Click Start sharing to go live.|Pulsa Prueba 7 segundos para grabar en memoria. Tienes 3 segundos para pausar la fuente antes de escuchar la mezcla. La grabación se borra al terminar o con Esc. Pulsa Compartir audio para empezar.|点击测试 7 秒将混音录入内存。回放前有 3 秒时间暂停音源。回放结束或按 Esc 后录音会被删除。点击开始共享即可发送混音。|जाँच के लिए 7 सेकंड का मिक्स मेमोरी में रिकॉर्ड करें। सुनने से पहले स्रोत रोकने के लिए 3 सेकंड हैं। अंत में या Esc दबाने पर रिकॉर्डिंग मिट जाती है। शुरू करने के लिए साझा करें दबाएँ।|7秒テストでミックスをメモリに録音します。再生までの3秒間に音源を一時停止してください。録音は再生終了時または Esc キーで削除されます。共有を開始で配信します。
+In background|Background mode|Segundo plano|后台运行|बैकग्राउंड में|バックグラウンド
+La X nasconde la finestra e la condivisione continua. Per uscire, fai clic destro sull’icona vicino all’orologio e scegli Esci.|The X hides the window and sharing continues. To quit, right-click the icon by the clock and select Quit.|La X oculta la ventana y la transmisión continúa. Para salir, haz clic derecho en el icono junto al reloj y elige Salir.|点击 X 可隐藏窗口，共享仍会继续。要退出，请右键单击时钟旁的图标并选择退出。|X से विंडो छिप जाती है और साझा करना जारी रहता है। बाहर निकलने के लिए घड़ी के पास आइकन पर राइट-क्लिक करके बंद करें चुनें।|X を押すと共有を続けたままウィンドウが隠れます。終了するには時計横のアイコンを右クリックして終了を選びます。
+Tempo scaduto durante l’apertura dell’app.|application timed out.|La aplicación no responde.|打开应用超时。|ऐप खोलने का समय समाप्त हुआ।|アプリの起動がタイムアウトしました。
+App chiusa. Aggiorna l’elenco e scegli una nuova sorgente.|application closed. Refresh and select a new source.|Aplicación cerrada. Actualiza y elige otra fuente.|应用已关闭。请刷新并选择其他音源。|ऐप बंद हो गया। रीफ़्रेश करके दूसरा स्रोत चुनें।|アプリが終了しました。更新して別の音源を選択してください。
+App chiusa. Scegli di nuovo la sorgente.|application closed. Select a source again.|Aplicación cerrada. Vuelve a elegir la fuente.|应用已关闭。请重新选择音源。|ऐप बंद हो गया। स्रोत फिर चुनें।|アプリが終了しました。音源を選び直してください。
+Dispositivo assente. Aggiorna l’elenco.|Device unavailable. Refresh the list.|Dispositivo no disponible. Actualiza la lista.|设备不可用。请刷新列表。|डिवाइस नहीं मिला। सूची रीफ़्रेश करें।|デバイスがありません。一覧を更新してください。
+Dispositivo audio fermo. Ricollegalo e aggiorna l’elenco.|Reconnect the audio device and refresh.|Vuelve a conectar el dispositivo y actualiza.|请重新连接音频设备并刷新。|ऑडियो डिवाइस फिर जोड़कर रीफ़्रेश करें।|音声デバイスを接続し直して更新してください。
+Imposta cuffie o altoparlanti come uscita predefinita.|Set headphones or speakers as default output.|Usa auriculares o altavoces como salida predeterminada.|将耳机或扬声器设为默认输出。|हेडफ़ोन या स्पीकर को डिफ़ॉल्ट आउटपुट बनाएँ।|既定の出力をヘッドホンかスピーカーに設定してください。
+Microfono fermo. Controlla il dispositivo.|Check the microphone connection.|Comprueba la conexión del micrófono.|请检查麦克风连接。|माइक का कनेक्शन जाँचें।|マイクの接続を確認してください。
+Riascolto interrotto. Verifica l’uscita audio.|Playback interrupted. Check audio output.|Reproducción interrumpida. Revisa la salida de audio.|回放中断。请检查音频输出。|प्लेबैक रुका। ऑडियो आउटपुट जाँचें।|再生が中断されました。音声出力を確認してください。
+Controlla il dispositivo e i permessi del microfono.|Check device and microphone permissions.|Revisa el dispositivo y los permisos del micrófono.|请检查设备和麦克风权限。|डिवाइस और माइक की अनुमतियाँ जाँचें।|デバイスとマイクの権限を確認してください。
+Impossibile salvare le preferenze.|Could not save settings.|No se pudieron guardar los ajustes.|无法保存设置。|सेटिंग्स सेव नहीं हुईं।|設定を保存できませんでした。
+Aggiornamento rinviato.|Update postponed.|Actualización aplazada.|更新已推迟。|अपडेट स्थगित।|更新を延期しました。
+Impossibile avviare Duofono.|Unable to start Duofono.|No se pudo iniciar Duofono.|无法启动 Duofono。|Duofono शुरू नहीं हो सका।|Duofono を起動できません。
